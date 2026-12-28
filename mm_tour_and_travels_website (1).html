@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="MM TOUR AND TRAVELS – Jaisalmer taxi, Toyota Etios, hotel bookings and local sightseeing tours. Book on WhatsApp.">
+<title>MM TOUR AND TRAVELS | Jaisalmer</title>
+<style>
+:root{--navy:#102b43;--gold:#d9ad61;--ink:#172536;--muted:#667585;--cream:#fbf8f2;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+a{text-decoration:none;color:inherit}.container{width:min(1120px,92%);margin:auto}
+.topbar{background:#0b2033;color:#e9edf1;font-size:13px;padding:8px 0}.topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 3px 18px #102b4310}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.5px;color:var(--navy)}.brand-mark{width:43px;height:43px;border-radius:12px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-size:19px;border:1px solid var(--gold)}
+.brand small{display:block;font-size:10px;letter-spacing:2px;color:#8b734d;font-weight:700}
+nav{display:flex;gap:23px;align-items:center;font-size:14px;font-weight:700}nav a:hover{color:#ad7d35}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--gold);color:#172536;padding:12px 20px;border-radius:5px;font-weight:800;border:0;cursor:pointer}.btn.dark{background:var(--navy);color:white}.btn.outline{background:transparent;border:1px solid #fff;color:#fff}
+.hero{min-height:590px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(7,25,41,.88),rgba(7,25,41,.28)),url('https://images.unsplash.com/photo-150 of 0000000?auto=format&fit=crop&w=1800&q=85');background-image:linear-gradient(90deg,rgba(7,25,41,.88),rgba(7,25,41,.28)),url('https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=1800&q=85');background-size:cover;background-position:center}
+.hero-content{max-width:650px;padding:85px 0}.eyebrow{color:var(--gold);font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:12px}.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.08;margin:15px 0}.hero p{font-size:18px;color:#e8edf1;max-width:570px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.quick{background:var(--cream);padding:22px 0}.quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.quick-item{display:flex;align-items:center;gap:12px;padding:12px}.quick-icon{width:42px;height:42px;border-radius:50%;background:#efe3ce;color:#785626;display:grid;place-items:center;font-size:20px}.quick-item b{display:block}.quick-item span{font-size:13px;color:var(--muted)}
+section{padding:76px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 38px}.section-head .eyebrow{color:#a77b39}.section-head h2{font-size:clamp(28px,4vw,40px);margin:8px 0;color:var(--navy)}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{border:1px solid #e9e5de;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 10px 28px #102b430b}.card img{width:100%;height:215px;object-fit:cover;display:block}.card-body{padding:21px}.card h3{margin:0 0 7px;color:var(--navy);font-size:20px}.card p{margin:0 0 15px;color:var(--muted);font-size:14px}.tag{display:inline-block;background:#f4ecdf;color:#795b2c;padding:5px 9px;border-radius:20px;font-size:11px;font-weight:800;margin-bottom:10px}
+.about{background:var(--cream)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.about-photo{width:100%;height:390px;object-fit:cover;border-radius:12px}.about h2{font-size:38px;color:var(--navy);line-height:1.15}.about p{color:var(--muted)}.checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0}.checks span{font-weight:700;font-size:14px}.checks span:before{content:'✓';color:#a77b39;margin-right:8px}
+.destinations{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.destination{position:relative;min-height:220px;border-radius:9px;overflow:hidden;color:white;background-size:cover;background-position:center;display:flex;align-items:end;padding:18px}.destination:before{content:'';position:absolute;inset:0;background:linear-gradient(transparent,rgba(0,0,0,.75))}.destination h3{position:relative;margin:0;font-size:19px}
+.contact{background:var(--navy);color:white}.contact .section-head h2{color:white}.contact .section-head p{color:#d0d8df}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}.contact-card{background:#183a56;border:1px solid #31516a;border-radius:10px;padding:25px}.contact-card h3{margin-top:0;color:var(--gold)}.contact-card p{color:#e1e8ee}.contact-link{display:block;margin:12px 0;font-weight:700}.contact-form{background:white;color:var(--ink);padding:25px;border-radius:10px}.contact-form label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px}.contact-form input,.contact-form select,.contact-form textarea{width:100%;padding:12px;border:1px solid #d9dee3;border-radius:5px;font:inherit}.contact-form button{width:100%;margin-top:15px}
+footer{background:#091a29;color:#c7d0d8;padding:24px 0;font-size:13px}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.float-wa{position:fixed;right:20px;bottom:20px;background:#1eae62;color:white;border-radius:50px;padding:13px 18px;font-weight:800;box-shadow:0 8px 22px #0003;z-index:20}
+@media(max-width:800px){nav{display:none}.hero{min-height:520px}.quick-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.about-grid,.contact-grid{grid-template-columns:1fr}.destinations{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.cards{grid-template-columns:1fr}.hero-content{padding:65px 0}.hero p{font-size:16px}.about-photo{height:270px}.checks{grid-template-columns:1fr 1fr}.topbar .container{justify-content:center;text-align:center}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="container"><span>Jaisalmer, Rajasthan • जैसलमेर, राजस्थान</span><span>Call / WhatsApp: +91 63506 38732</span></div></div>
+<header><div class="container nav">
+<a class="brand" href="#home"><span class="brand-mark">MM</span><span>MM TOUR AND TRAVELS<small>JOURNEYS • COMFORT • MEMORIES</small></span></a>
+<nav><a href="#home">Home</a><a href="#services">Services</a><a href="#destinations">Destinations</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="https://wa.me/916350638732?text=Namaste%20MM%20Tour%20and%20Travels%2C%20mujhe%20booking%20karni%20hai." target="_blank" rel="noopener">Book Now</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="container"><div class="hero-content">
+<div class="eyebrow">WELCOME TO THE GOLDEN CITY</div>
+<h1>Discover Jaisalmer<br><span style="color:var(--gold)">With Comfort & Care</span></h1>
+<p>Explore the beauty of the Thar Desert with trusted local travel support. Taxi, hotel and sightseeing bookings made easy.</p>
+<p>थार रेगिस्तान की खूबसूरती का आनंद लें — टैक्सी, होटल और जैसलमेर घूमने की बुकिंग एक ही जगह।</p>
+<div class="hero-actions"><a class="btn" href="https://wa.me/916350638732?text=Hello%2C%20I%20want%20to%20book%20a%20Jaisalmer%20tour." target="_blank" rel="noopener">WhatsApp Booking</a><a class="btn outline" href="#services">Explore Services</a></div>
+</div></div></section>
+<div class="quick"><div class="container quick-grid">
+<div class="quick-item"><div class="quick-icon">🚕</div><div><b>Comfortable Taxi</b><span>आरामदायक टैक्सी सेवा</span></div></div>
+<div class="quick-item"><div class="quick-icon">🏨</div><div><b>Hotel Booking</b><span>होटल बुकिंग सुविधा</span></div></div>
+<div class="quick-item"><div class="quick-icon">🏜️</div><div><b>Local Sightseeing</b><span>जैसलमेर लोकल टूर</span></div></div>
+</div></div>
+<section id="services"><div class="container"><div class="section-head"><div class="eyebrow">WHAT WE OFFER • हमारी सेवाएं</div><h2>Travel Services for Every Journey</h2><p>Plan your Jaisalmer visit with convenient local booking support.</p></div>
+<div class="cards">
+<article class="card"><img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=80" alt="White sedan car"><div class="card-body"><span class="tag">TAXI SERVICE</span><h3>Toyota Etios Booking</h3><p>Comfortable local and outstation taxi service for your Jaisalmer journey. टोयोटा इटियॉस टैक्सी बुकिंग।</p><a class="btn dark" href="https://wa.me/916350638732?text=I%20want%20to%20book%20Toyota%20Etios." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80" alt="Hotel swimming pool"><div class="card-body"><span class="tag">STAY COMFORTABLY</span><h3>Hotel Booking</h3><p>Ask us for hotel options to suit your trip and stay preferences. अपने सफर के लिए होटल बुकिंग करवाएं।</p><a class="btn dark" href="https://wa.me/916350638732?text=I%20need%20hotel%20booking%20in%20Jaisalmer." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=80" alt="Desert dunes"><div class="card-body"><span class="tag">TOUR PACKAGES</span><h3>Jaisalmer Tour</h3><p>Discover forts, desert dunes, cultural experiences and local attractions. जैसलमेर के दर्शनीय स्थल घूमें।</p><a class="btn dark" href="https://wa.me/916350638732?text=Please%20share%20Jaisalmer%20tour%20package%20details." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+</div></div></section>
+<section class="about" id="about"><div class="container about-grid">
+<img class="about-photo" src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=1100&q=85" alt="Jaisalmer golden sandstone fort">
+<div><div class="eyebrow">ABOUT US • हमारे बारे में</div><h2>Your Local Travel Partner in Jaisalmer</h2><p>MM TOUR AND TRAVELS helps visitors explore Jaisalmer with taxi booking, hotel booking and local sightseeing assistance. We aim to make your journey convenient and memorable.</p><p>MM TOUR AND TRAVELS के साथ जैसलमेर की यात्रा को आसान और यादगार बनाएं। बुकिंग और जानकारी के लिए सीधे संपर्क करें।</p><div class="checks"><span>Local booking support</span><span>Easy WhatsApp enquiry</span><span>Taxi & hotel assistance</span><span>Jaisalmer sightseeing</span></div><b>Contact Person: Surendra Tanwar</b></div>
+</div></section>
+<section id="destinations"><div class="container"><div class="section-head"><div class="eyebrow">EXPLORE JAISALMER</div><h2>Popular Places to Visit</h2><p>जैसलमेर के लोकप्रिय पर्यटन स्थल</p></div>
+<div class="destinations">
+<div class="destination" style="background-image:url('https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=700&q=80')"><h3>Sam Sand Dunes</h3></div>
+<div class="destination" style="background-image:url('https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=700&q=80')"><h3>Jaisalmer Fort</h3></div>
+<div class="destination" style="background-image:url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80')"><h3>Tanot Mata Mandir</h3></div>
+<div class="destination" style="background-image:url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=80')"><h3>Longewala & Border</h3></div>
+<div class="destination" style="background-image:url('https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=700&q=80')"><h3>Kuldhara Village</h3></div>
+</div></div></section>
+<section class="contact" id="contact"><div class="container"><div class="section-head"><div class="eyebrow">LET'S PLAN YOUR TRIP</div><h2>Contact & Booking</h2><p>अपनी बुकिंग के लिए जानकारी भेजें — हमसे WhatsApp पर संपर्क करें।</p></div>
+<div class="contact-grid"><div class="contact-card"><h3>MM TOUR AND TRAVELS</h3><p>Your Jaisalmer taxi, hotel and tour booking partner.</p><a class="contact-link" href="tel:+916350638732">☎ +91 63506 38732</a><a class="contact-link" href="https://wa.me/916350638732" target="_blank" rel="noopener">✉ WhatsApp: 6350638732</a><p><b>Contact Person:</b> Surendra Tanwar</p><p><b>Location:</b> Jaisalmer, Rajasthan, India</p><a class="btn" href="https://wa.me/916350638732?text=Namaste%2C%20mujhe%20booking%20ki%20jaankari%20chahiye." target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+<form class="contact-form" onsubmit="sendBooking(event)"><h3>Quick Booking Enquiry</h3><label for="name">Your Name / आपका नाम</label><input id="name" required placeholder="Enter your name"><label for="service">Service Required / सेवा</label><select id="service"><option>Taxi – Toyota Etios</option><option>Hotel Booking</option><option>Jaisalmer Tour Package</option><option>Other Enquiry</option></select><label for="date">Travel Date / यात्रा की तारीख</label><input id="date" type="date"><label for="message">Message / जानकारी</label><textarea id="message" rows="3" placeholder="Pickup, destination, guests, etc."></textarea><button class="btn dark" type="submit">Send Enquiry on WhatsApp</button></form>
+</div></div></section>
+</main>
+<footer><div class="container footer-row"><span>© <span id="year"></span> MM TOUR AND TRAVELS. All rights reserved.</span><span>Jaisalmer • Rajasthan • India</span></div></footer>
+<a class="float-wa" href="https://wa.me/916350638732?text=Hello%20MM%20Tour%20and%20Travels" target="_blank" rel="noopener">WhatsApp Booking</a>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+function sendBooking(e){e.preventDefault();const n=document.getElementById('name').value;const s=document.getElementById('service').value;const d=document.getElementById('date').value;const m=document.getElementById('message').value;const text=`Hello MM TOUR AND TRAVELS,%0AName: ${encodeURIComponent(n)}%0AService: ${encodeURIComponent(s)}%0ATravel date: ${encodeURIComponent(d||'Not specified')}%0AMessage: ${encodeURIComponent(m)}`;window.open('https://wa.me/916350638732?text='+text,'_blank')}
+</script>
+</body></html>
